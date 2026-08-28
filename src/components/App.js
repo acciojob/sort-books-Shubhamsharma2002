@@ -1,13 +1,14 @@
-
-import React from "react";
-import './../styles/App.css';
+import React from 'react';
+import BooksList from './components/BooksList';
+import './styles/App.css';
 
 const App = () => {
   return (
     <div>
-        {/* Do not remove the main div */}
+      <h1>Book Sorting App</h1>
+      <BooksList />
     </div>
-  )
-}
+  );
+};
 
-export default App
+export default App;
