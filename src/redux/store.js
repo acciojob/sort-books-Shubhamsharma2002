@@ -1,6 +1,6 @@
-import { createStore, applyMiddleware, combineReducers } from 'redux';
-import thunk from 'redux-thunk';
-import { bookReducer } from './reducer';
+import { createStore, applyMiddleware, combineReducers } from "redux";
+import thunk from "redux-thunk";
+import { bookReducer } from "./reducer";
 
 const rootReducer = combineReducers({
   booksState: bookReducer,
