@@ -1,11 +1,11 @@
-import React from 'react';
-import BooksList from './components/BooksList';
-import './styles/App.css';
+import React from "react";
+import BooksList from "./BooksList";
+import "../styles/App.css";
 
 const App = () => {
   return (
     <div>
-      <h1>Book Sorting App</h1>
+      <h1>Books List</h1>
       <BooksList />
     </div>
   );
